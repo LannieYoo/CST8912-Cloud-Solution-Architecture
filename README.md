@@ -11,6 +11,7 @@ Lab work for CST8912 (Algonquin College, Cloud Development and Operations), Fall
 | Lab 6 | Private access to an Azure Storage account with Azure Private Link and a Private Endpoint | [lab6/README.md](lab6/README.md) |
 | Lab 7 | Monitoring an Azure virtual machine with Azure Monitor: alerts, action groups, alert processing rules and Log Analytics | [lab7/README.md](lab7/README.md) |
 | Lab 8 | Governance for Azure resources: tags, Azure Policy and resource locks | [lab8/README.md](lab8/README.md) |
+| Lab 9 | Azure SQL Database security: Defender for SQL, data classification and auditing | [lab9/README.md](lab9/README.md) |
 
 ## About me
 
