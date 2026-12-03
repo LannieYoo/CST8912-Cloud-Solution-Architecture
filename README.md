@@ -12,6 +12,7 @@ Lab work for CST8912 (Algonquin College, Cloud Development and Operations), Fall
 | Lab 7 | Monitoring an Azure virtual machine with Azure Monitor: alerts, action groups, alert processing rules and Log Analytics | [lab7/README.md](lab7/README.md) |
 | Lab 8 | Governance for Azure resources: tags, Azure Policy and resource locks | [lab8/README.md](lab8/README.md) |
 | Lab 9 | Azure SQL Database security: Defender for SQL, data classification and auditing | [lab9/README.md](lab9/README.md) |
+| Lab 10 | Azure Logic Apps: alert emails from a SQL Database, an alert for a missing daily file, and monitoring | [lab10/README.md](lab10/README.md) |
 
 ## About me
 
